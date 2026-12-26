@@ -6,7 +6,7 @@
 <a href="mailto:naveengali80@gmail.com"><img alt="Open to full-time engineering roles" src="https://img.shields.io/badge/Open_to-Full--time_roles-2dd4bf?style=for-the-badge&amp;labelColor=172c46" /></a>
 <a href="https://github.com/DataStrategyLab/privilab"><img alt="PriviLAB engineering and maintenance contributor" src="https://img.shields.io/badge/Open_source-PriviLAB-a78bfa?style=for-the-badge&amp;labelColor=172c46" /></a>
 
-**[Recent contributions](#open-source--privilab) · [Polyhistor](#building--polyhistor) · [Projects](#projects-to-explore) · [Stack](#tools-i-work-with)**
+**[Recent contributions](#open-source--privilab) · [Polyhistor](#polyhistor--previously-built) · [Projects](#projects-to-explore) · [Stack](#tools-i-work-with)**
 
 </div>
 
