@@ -12,9 +12,11 @@
 
 ## Hi, I'm Naveen
 
-I'm a **software engineer and technical lead** building across product interfaces, backend services, data pipelines, and applied AI. I enjoy owning the path from a customer problem to software people can use—and understanding what happens when it breaks.
+AI Engineer (Contract) at Data Strategy Lab building document RAG, retrieval, reranking and evaluation systems in TypeScript/Python. Previously co-founder and tech lead at Polyhistor, where D-GIX hit **0.97 Recall@10 on 3.55M POIs at 19ms warm**. Open to full-time roles. Washington, DC, remote or relocation.
 
-Currently building **Polyhistor's location-intelligence platform** with a small team, working on **MatterGate**, and contributing engineering and maintenance to **PriviLAB** at Data Strategy Lab.
+I'm an **AI Engineer** building document RAG, retrieval and evaluation systems, with a background across product interfaces, backend services, and data pipelines. I enjoy owning the path from a customer problem to software people can use—and understanding what happens when it breaks.
+
+Currently an AI Engineer (Contract) at **Data Strategy Lab**, working on **MatterGate** and contributing engineering and maintenance to **PriviLAB**. Previously co-founder and technical lead at **Polyhistor**, a geospatial AI platform.
 
 **Open to full-time product, full-stack, backend, and founding-engineer roles.** Based in Washington, DC; open to remote work and relocation, including SF and NYC.
 
@@ -37,11 +39,11 @@ My recent merged contributions include:
 
 [Source](https://github.com/DataStrategyLab/privilab) · [My pull requests](https://github.com/DataStrategyLab/privilab/pulls?q=is%3Apr+author%3ANaveenGali11) · [Contributor credits](https://github.com/DataStrategyLab/privilab/blob/main/CONTRIBUTORS.md)
 
-## Building · Polyhistor
+## Polyhistor · previously built
 
 ### Location intelligence, from ingestion to customer experience
 
-At **Polyhistor Inc.**, I'm a **Software Engineer & Technical Lead** working alongside a small engineering team. My hands-on work spans React/TypeScript interfaces, the Next.js website, backend services, database architecture, ingestion, and APIs.
+At **Polyhistor Inc.**, I was a **co-founder and Software Engineer & Technical Lead** working alongside a small engineering team. My hands-on work spanned React/TypeScript interfaces, the Next.js website, backend services, database architecture, ingestion, and APIs.
 
 - Built neighborhood-insight pages and **walkability, greenery, and noise-scoring APIs** for **Inhotel Inc.'s European-city pilot**.
 - Built a **DuckDB ingestion pipeline over 3.55M+ Overture Maps places**, replacing a Pandas workflow that hit memory limits.
